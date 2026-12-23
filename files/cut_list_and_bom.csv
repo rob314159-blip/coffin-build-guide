@@ -1,0 +1,67 @@
+no,part_id,name,version,step,material,x_across,y_along,z_up,size_x_across_in,size_y_along_in,size_z_up_in,note
+1,end_board_head_lower,End board (1x8),both,4,Pine (S4S),-13.25,0.0,0.0,26.5,0.75,7.25,nails to posts; splice nails inside
+2,end_board_head_upper,End board (1x8),both,4,Pine (S4S),-13.25,0.0,7.25,26.5,0.75,7.25,nails to posts; splice nails inside
+3,end_board_foot_lower,End board (1x8),both,4,Pine (S4S),-13.25,79.25,0.0,26.5,0.75,7.25,nails to posts; splice nails inside
+4,end_board_foot_upper,End board (1x8),both,4,Pine (S4S),-13.25,79.25,7.25,26.5,0.75,7.25,nails to posts; splice nails inside
+5,side_board_left_lower,Side board (1x8),both,4,Pine (S4S),-11.75,0.75,0.0,0.75,78.5,7.25,nails to posts; screws from outside at ledgers
+6,side_board_left_upper,Side board (1x8),both,4,Pine (S4S),-11.75,0.75,7.25,0.75,78.5,7.25,nails to posts; screws from outside at ledgers
+7,side_board_right_lower,Side board (1x8),both,4,Pine (S4S),11.0,0.75,0.0,0.75,78.5,7.25,nails to posts; screws from outside at ledgers
+8,side_board_right_upper,Side board (1x8),both,4,Pine (S4S),11.0,0.75,7.25,0.75,78.5,7.25,nails to posts; screws from outside at ledgers
+9,floor_01,Floor board (1x8),both,12,Pine (S4S),-10.875,0.75,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+10,floor_02,Floor board (1x8),both,12,Pine (S4S),-10.875,8.0,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+11,floor_03,Floor board (1x8),both,12,Pine (S4S),-10.875,15.25,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+12,floor_04,Floor board (1x8),both,12,Pine (S4S),-10.875,22.5,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+13,floor_05,Floor board (1x8),both,12,Pine (S4S),-10.875,29.75,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+14,floor_06,Floor board (1x8),both,12,Pine (S4S),-10.875,37.0,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+15,floor_07,Floor board (1x8),both,12,Pine (S4S),-10.875,44.25,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+16,floor_08,Floor board (1x8),both,12,Pine (S4S),-10.875,51.5,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+17,floor_09,Floor board (1x8),both,12,Pine (S4S),-10.875,58.75,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+18,floor_10,Floor board (1x8),both,12,Pine (S4S),-10.875,66.0,1.5,21.75,7.25,0.75,6 screws: 2 into each ledger
+19,floor_11,Floor board (1x6),both,12,Pine (S4S),-10.875,73.25,1.5,21.75,5.5,0.75,6 screws: 2 into each ledger
+20,ledger_side_left,Side ledger (2x2),both,9,Pine (S4S),-11.0,0.75,0.0,1.5,78.5,1.5,"glue; 9 screws #8 x 2 from outside, every 8 in (about 6 to 70 in), countersunk, 9/64 in clearance, 1/8 in pilot 1 1/4 in deep"
+21,ledger_side_right,Side ledger (2x2),both,9,Pine (S4S),9.5,0.75,0.0,1.5,78.5,1.5,"glue; 9 screws #8 x 2 from outside, every 8 in (about 6 to 70 in), countersunk, 9/64 in clearance, 1/8 in pilot 1 1/4 in deep"
+22,ledger_centre,Centre ledger (2x2),both,10,Pine (S4S),-0.75,0.75,0.0,1.5,78.5,1.5,2 screws through each end board
+23,runner_left,Runner (2x2),both,11,Pine (S4S),-11.0,0.0,-1.5,1.5,80.0,1.5,"glue to ledger bottom with box lifted on blocks; drive 4 #10 x 2 1/2 screws UP from below through runner into ledger (3/16 in clearance, 5/32 in pilot 1 in deep)"
+24,runner_centre,Runner (2x2),both,11,Pine (S4S),-0.75,0.0,-1.5,1.5,80.0,1.5,"glue to ledger bottom with box lifted on blocks; drive 4 #10 x 2 1/2 screws UP from below through runner into ledger (3/16 in clearance, 5/32 in pilot 1 in deep)"
+25,runner_right,Runner (2x2),both,11,Pine (S4S),9.5,0.0,-1.5,1.5,80.0,1.5,"glue to ledger bottom with box lifted on blocks; drive 4 #10 x 2 1/2 screws UP from below through runner into ledger (3/16 in clearance, 5/32 in pilot 1 in deep)"
+26,post_left_head,Corner post (2x2),both,6,Pine (S4S),-13.25,0.75,0.0,1.5,1.5,14.5,2 nails 2 in from outside through end board into post; 4 nails 2 in from inside through side into post (2 per stacked board); 2 nails 2 in through side rail from outside into post
+27,post_left_foot,Corner post (2x2),both,6,Pine (S4S),-13.25,77.75,0.0,1.5,1.5,14.5,2 nails 2 in from outside through end board into post; 4 nails 2 in from inside through side into post (2 per stacked board); 2 nails 2 in through side rail from outside into post
+28,post_right_head,Corner post (2x2),both,6,Pine (S4S),11.75,0.75,0.0,1.5,1.5,14.5,2 nails 2 in from outside through end board into post; 4 nails 2 in from inside through side into post (2 per stacked board); 2 nails 2 in through side rail from outside into post
+29,post_right_foot,Corner post (2x2),both,6,Pine (S4S),11.75,77.75,0.0,1.5,1.5,14.5,2 nails 2 in from outside through end board into post; 4 nails 2 in from inside through side into post (2 per stacked board); 2 nails 2 in through side rail from outside into post
+30,side_splice_left,Side splice (1x3),both,4,Pine (S4S),-12.5,2.25,6.0,0.75,75.5,2.5,"9 nails 1 1/4 in, alternating boards"
+31,side_splice_right,Side splice (1x3),both,4,Pine (S4S),11.75,2.25,6.0,0.75,75.5,2.5,"9 nails 1 1/4 in, alternating boards"
+32,end_splice_head,End splice (1x3),both,5,Pine (S4S),-10.75,0.75,6.0,21.5,0.75,2.5,3 nails 1 1/4 in
+33,end_splice_foot,End splice (1x3),both,5,Pine (S4S),-10.75,78.5,6.0,21.5,0.75,2.5,3 nails 1 1/4 in
+34,side_cleat_left_fore,Side cleat (2x2),both,13,Pine (S4S),-13.25,16.75,2.5,1.5,6.5,1.5,"glue to side; 2 carriage bolts 5/16 x 3 in, smooth head inside the box under any liner, through side, cleat and rail; 5/16 in SAE washer (11/16 in) and hex nut in a 13/16 in pocket, 3/8 in deep, bored with a Forstner bit, cut into the rail outside face (nut stays inside the rail; tip flush)"
+35,side_cleat_left_aft,Side cleat (2x2),both,13,Pine (S4S),-13.25,56.75,2.5,1.5,6.5,1.5,"glue to side; 2 carriage bolts 5/16 x 3 in, smooth head inside the box under any liner, through side, cleat and rail; 5/16 in SAE washer (11/16 in) and hex nut in a 13/16 in pocket, 3/8 in deep, bored with a Forstner bit, cut into the rail outside face (nut stays inside the rail; tip flush)"
+36,side_cleat_right_fore,Side cleat (2x2),both,13,Pine (S4S),11.75,16.75,2.5,1.5,6.5,1.5,"glue to side; 2 carriage bolts 5/16 x 3 in, smooth head inside the box under any liner, through side, cleat and rail; 5/16 in SAE washer (11/16 in) and hex nut in a 13/16 in pocket, 3/8 in deep, bored with a Forstner bit, cut into the rail outside face (nut stays inside the rail; tip flush)"
+37,side_cleat_right_aft,Side cleat (2x2),both,13,Pine (S4S),11.75,56.75,2.5,1.5,6.5,1.5,"glue to side; 2 carriage bolts 5/16 x 3 in, smooth head inside the box under any liner, through side, cleat and rail; 5/16 in SAE washer (11/16 in) and hex nut in a 13/16 in pocket, 3/8 in deep, bored with a Forstner bit, cut into the rail outside face (nut stays inside the rail; tip flush)"
+38,side_rail_left,Side rail (1x3),both,13,Pine (S4S),-14.0,0.0,2.5,0.75,80.0,2.5,"glue over cleats; bolts through cleats (see side cleat); 2 nails 2 in per post from outside into each corner post; pocket for each nut cut 3/8 in deep into outside face, leaving 3/8 in of rail under the washer"
+39,side_rail_right,Side rail (1x3),both,13,Pine (S4S),13.25,0.0,2.5,0.75,80.0,2.5,"glue over cleats; bolts through cleats (see side cleat); 2 nails 2 in per post from outside into each corner post; pocket for each nut cut 3/8 in deep into outside face, leaving 3/8 in of rail under the washer"
+40,end_cleat_head_left,End cleat (1x3),both,14,Pine (S4S),-11.25,-0.75,2.5,6.5,0.75,2.5,"glue to end board; 2 carriage bolts 5/16 x 2 1/4 in, smooth head inside the box, through end board, cleat and rail; 5/16 in SAE washer and hex nut in a 13/16 in pocket, 3/8 in deep, cut into the rail outside face (tip flush)"
+41,end_cleat_head_right,End cleat (1x3),both,14,Pine (S4S),4.75,-0.75,2.5,6.5,0.75,2.5,"glue to end board; 2 carriage bolts 5/16 x 2 1/4 in, smooth head inside the box, through end board, cleat and rail; 5/16 in SAE washer and hex nut in a 13/16 in pocket, 3/8 in deep, cut into the rail outside face (tip flush)"
+42,end_cleat_foot_left,End cleat (1x3),both,14,Pine (S4S),-11.25,80.0,2.5,6.5,0.75,2.5,"glue to end board; 2 carriage bolts 5/16 x 2 1/4 in, smooth head inside the box, through end board, cleat and rail; 5/16 in SAE washer and hex nut in a 13/16 in pocket, 3/8 in deep, cut into the rail outside face (tip flush)"
+43,end_cleat_foot_right,End cleat (1x3),both,14,Pine (S4S),4.75,80.0,2.5,6.5,0.75,2.5,"glue to end board; 2 carriage bolts 5/16 x 2 1/4 in, smooth head inside the box, through end board, cleat and rail; 5/16 in SAE washer and hex nut in a 13/16 in pocket, 3/8 in deep, cut into the rail outside face (tip flush)"
+44,end_rail_head,End rail (1x3),both,14,Pine (S4S),-13.25,-1.5,2.5,26.5,0.75,2.5,glue; bolts through end cleats
+45,end_rail_foot,End rail (1x3),both,14,Pine (S4S),-13.25,80.75,2.5,26.5,0.75,2.5,glue; bolts through end cleats
+46,lid_board_1,Lid board (1x10),coffin,15,Pine (S4S),-13.875,-0.5,14.5,9.25,81.0,0.75,"glued edge to edge, clamped"
+47,lid_board_2,Lid board (1x10),coffin,15,Pine (S4S),-4.625,-0.5,14.5,9.25,81.0,0.75,"glued edge to edge, clamped"
+48,lid_board_3,Lid board (1x10),coffin,15,Pine (S4S),4.625,-0.5,14.5,9.25,81.0,0.75,"glued edge to edge, clamped"
+49,lid_brace_31in,Lid brace (1x3),coffin,15,Pine (S4S),-10.75,29.25,13.75,21.5,2.5,0.75,glue; 2 nails per lid board from brace into lid
+50,lid_brace_53in,Lid brace (1x3),coffin,15,Pine (S4S),-10.75,51.25,13.75,21.5,2.5,0.75,glue; 2 nails per lid board from brace into lid
+51,lid_cross,"Lid cross, red oak (12 in tall, about 7.9 in wide)",coffin,16,Red oak,-3.95,34.0,15.25,7.9,12.0,0.75,"glue to lid top, centred 40 in from head end; 1 1/4 in nails up from lid underside into the cross, about 2 in apart around the outline"
+52,bc_shelf_1,"Bookcase shelf (1x10, 21.5 x 9.25 in), adjustable",bookcase,16,Pine (S4S),-10.75,12.0,2.25,21.5,0.75,9.25,"rests on 1x2 cleats; height proposed, adjustable"
+53,bc_cleat_1L,"Bookcase shelf cleat (1x2), left",bookcase,16,Pine (S4S),-10.75,11.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+54,bc_cleat_1R,"Bookcase shelf cleat (1x2), right",bookcase,16,Pine (S4S),9.25,11.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+55,bc_shelf_2,"Bookcase shelf (1x10, 21.5 x 9.25 in), adjustable",bookcase,16,Pine (S4S),-10.75,25.0,2.25,21.5,0.75,9.25,"rests on 1x2 cleats; height proposed, adjustable"
+56,bc_cleat_2L,"Bookcase shelf cleat (1x2), left",bookcase,16,Pine (S4S),-10.75,24.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+57,bc_cleat_2R,"Bookcase shelf cleat (1x2), right",bookcase,16,Pine (S4S),9.25,24.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+58,bc_shelf_3,"Bookcase shelf (1x10, 21.5 x 9.25 in), adjustable",bookcase,16,Pine (S4S),-10.75,38.0,2.25,21.5,0.75,9.25,"rests on 1x2 cleats; height proposed, adjustable"
+59,bc_cleat_3L,"Bookcase shelf cleat (1x2), left",bookcase,16,Pine (S4S),-10.75,37.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+60,bc_cleat_3R,"Bookcase shelf cleat (1x2), right",bookcase,16,Pine (S4S),9.25,37.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+61,bc_shelf_4,"Bookcase shelf (1x10, 21.5 x 9.25 in), adjustable",bookcase,16,Pine (S4S),-10.75,51.0,2.25,21.5,0.75,9.25,"rests on 1x2 cleats; height proposed, adjustable"
+62,bc_cleat_4L,"Bookcase shelf cleat (1x2), left",bookcase,16,Pine (S4S),-10.75,50.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+63,bc_cleat_4R,"Bookcase shelf cleat (1x2), right",bookcase,16,Pine (S4S),9.25,50.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+64,bc_shelf_5,"Bookcase shelf (1x10, 21.5 x 9.25 in), adjustable",bookcase,16,Pine (S4S),-10.75,64.0,2.25,21.5,0.75,9.25,"rests on 1x2 cleats; height proposed, adjustable"
+65,bc_cleat_5L,"Bookcase shelf cleat (1x2), left",bookcase,16,Pine (S4S),-10.75,63.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
+66,bc_cleat_5R,"Bookcase shelf cleat (1x2), right",bookcase,16,Pine (S4S),9.25,63.25,2.25,1.5,0.75,9.25,glue and nail to inside of side
